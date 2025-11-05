@@ -1,0 +1,19 @@
+#topbar {
+    background-color: aquamarine;
+}
+
+#sidebar {
+    background-color: cadetblue;
+}
+
+#content {
+    background-color: bisque;
+}
+
+#gridContainer {
+    display: grid;
+    width: 100%;
+    height: 100%;
+    background-color: coral;
+    grid-template-columns: 20% 20% 20% 20% 20%;
+}
