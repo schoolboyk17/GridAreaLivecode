@@ -1,13 +1,23 @@
+html, body {
+    margin: 0px;
+    padding: 0px;
+    width: 100%;
+    height: 100%;
+}
+
 #topbar {
     background-color: aquamarine;
+    grid-area: head;
 }
 
 #sidebar {
     background-color: cadetblue;
+    grid-area: side;
 }
 
 #content {
     background-color: bisque;
+    grid-area: cont;
 }
 
 #gridContainer {
@@ -15,5 +25,12 @@
     width: 100%;
     height: 100%;
     background-color: coral;
-    grid-template-columns: 20% 20% 20% 20% 20%;
+    grid-template-columns: 1.5fr 2fr 2fr 2fr 2fr;
+    grid-template-rows: 25% 25% 25% 25%;
+    grid-template-areas:
+        "head head head head head"
+        "side cont cont cont cont"
+        "side cont cont cont cont"
+        "side cont cont cont cont"
+    ;
 }
